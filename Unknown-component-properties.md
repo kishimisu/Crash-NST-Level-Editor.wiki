@@ -1,4 +1,4 @@
-## Table Of Content
+## Table Of Contents
 
 - [Enemy_Basic_Behavior_c](#Enemy_Basic_Behavior_c)
 
